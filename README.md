@@ -118,7 +118,7 @@ recycled-plastic-price-forecast/
 │   ├── analysis_original.R
 │   └── analysis_clean.R
 ├── report/
-│   └── report.pdf
+│   └── 재활용 폐플라스틱 가격 시계열 분석.pdf
 └── README.md
 ```
 
