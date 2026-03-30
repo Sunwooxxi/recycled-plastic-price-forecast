@@ -134,8 +134,8 @@ recycled-plastic-price-forecast/
 
 ## Authors
 
-- 김서윤 (Seoyun Kim)
 - 정선우 (Sunwoo Jung)
+- 김서윤 (Seoyun Kim)
 
 *Applied Time Series Analysis*
 
